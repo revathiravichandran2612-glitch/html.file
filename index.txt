@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>HealthCare Pharmacy</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <h1>HealthCare Pharmacy</h1>
+
+    <input type="text" id="search" placeholder="Search medicines...">
+
+    <div class="cart">
+        🛒 Cart: <span id="cartCount">0</span>
+    </div>
+</header>
+
+<section class="products" id="productContainer">
+</section>
+
+<script src="script.js"></script>
+
+</body>
+</html>
