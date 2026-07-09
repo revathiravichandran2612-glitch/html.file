@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>PharmaCart – Online Pharmacy</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+    <!-- Header -->
+    <header class="header">
+        <div class="logo">PharmaCart</div>
+        <div class="search-bar">
+            <input type="text" id="searchInput" placeholder="Search medicines, health products..." />
+            <button id="searchBtn">Search</button>
+        </div>
+        <div class="header-right">
+            <span class="header-link">Sign In</span>
+            <div class="cart-icon" id="cartBtn">
+                🛒 <span id="cartCount">0</span>
+            </div>
+        </div>
+    </header>
+
+    <!-- Category bar -->
+    <nav class="nav-bar">
+        <span class="nav-item">All</span>
+        <span class="nav-item">Tablets</span>
+        <span class="nav-item">Syrups</span>
+        <span class="nav-item">Supplements</span>
+        <span class="nav-item">Personal Care</span>
+    </nav>
+
+    <!-- Main content -->
+    <main class="main">
+        <!-- Left: product list -->
+        <section class="products-section">
+            <h2>Medicines & Health Products</h2>
+            <div id="productGrid" class="product-grid">
+                <!-- JS will inject product cards here -->
+            </div>
+        </section>
+
+        <!-- Right: cart summary -->
+        <aside class="cart-section" id="cartSection">
+            <h3>Your Cart</h3>
+            <div id="cartItems"></div>
+            <div class="cart-footer">
+                <div>Total: ₹<span id="cartTotal">0</span></div>
+                <button class="btn-primary">Proceed to Checkout</button>
+                <button class="btn-secondary" id="clearCartBtn">Clear Cart</button>
+            </div>
+        </aside>
+    </main>
+
+    <footer class="footer">
+        <p>© 2026 PharmaCart. All rights reserved.</p>
+    </footer>
+
+    <script src="{{ url_for('static', filename='app.js') }}"></script>
+</body>
+</html>
